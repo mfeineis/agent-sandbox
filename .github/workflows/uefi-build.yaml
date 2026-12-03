@@ -15,7 +15,9 @@ permissions:
 
 env:
   # Full commit behind the reviewed edk2-stable202605 release.
-  EDK2_REF: b03a21a63e3bd001f52c527e5a57feddb53a690b
+  EDK2_REF_edk2_stable202605: b03a21a63e3bd001f52c527e5a57feddb53a690b
+  # Full commit behind the reviewed edk2-stable202611 release.
+  EDK2_REF: 556dcfb466e9f05affeaff881d738807f8156d3c
 
 jobs:
   build:
